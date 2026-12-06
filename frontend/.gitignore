@@ -1,0 +1,11 @@
+# Node & Package Managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Vite & TypeScript Builds
+dist/
+dist-ssr/
+*.local
+.eslintcache
