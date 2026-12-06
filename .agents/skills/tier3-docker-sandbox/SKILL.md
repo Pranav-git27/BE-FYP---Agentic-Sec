@@ -1,6 +1,6 @@
 ---
 name: tier3-docker-sandbox
-description: Implement or debug Tier 3 rootless Docker sandbox execution, pytest baseline vs patched regression testing, Semgrep re-scanning, and human-gated GitHub PR payloads. Use when working on src/agenticsec/tier3/.
+description: Implement or debug Tier 3 rootless Docker sandbox execution, pytest baseline vs patched regression testing, Semgrep re-scanning, and human-gated GitHub PR payloads. Use when working on backend/src/agenticsec/tier3/.
 ---
 
 # Tier 3: Isolated Sandboxed Verification

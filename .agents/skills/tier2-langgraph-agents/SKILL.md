@@ -1,6 +1,6 @@
 ---
 name: tier2-langgraph-agents
-description: Build or update the Tier 2 LangGraph finite state machine, Pydantic v2 agent schemas, Triage, Context Retrieval, Patch Synthesizer, and Security Critic agents. Use when working on src/agenticsec/tier2/.
+description: Build or update the Tier 2 LangGraph finite state machine, Pydantic v2 agent schemas, Triage, Context Retrieval, Patch Synthesizer, and Security Critic agents. Use when working on backend/src/agenticsec/tier2/.
 ---
 
 # Tier 2: Schema-Constrained Multi-Agent Core
@@ -21,4 +21,4 @@ description: Build or update the Tier 2 LangGraph finite state machine, Pydantic
 5. **Bounded Loop:** Cap Synthesizer <-> Critic iterations at `K_max = 3`. On exhaustion, transition to `UNRESOLVED`.
 
 ## Routing
-- Use LiteLLM / OpenAI-compatible SDK with configurable per-role model tiers (`small` for Triage/Retrieval, `strong` for Synthesizer/Critic).
+- Use LiteLLM / OpenAI-compatible SDK reading provider credentials from `.env` (OpenRouter free tier, Gemini API, or NVIDIA NIM).

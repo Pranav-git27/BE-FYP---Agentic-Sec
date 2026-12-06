@@ -1,6 +1,6 @@
 ---
 name: tier1-ast-slicer
-description: Implement or modify Tier 1 SARIF 2.1.0 ingestion, py-tree-sitter Python CST parsing, intra-procedural backward slicing, comment stripping, and 2,000-token context bounding. Use when working on src/agenticsec/tier1/ or static analysis inputs.
+description: Implement or modify Tier 1 SARIF 2.1.0 ingestion, py-tree-sitter Python CST parsing, intra-procedural backward slicing, comment stripping, and 2,000-token context bounding. Use when working on backend/src/agenticsec/tier1/ or static analysis inputs.
 ---
 
 # Tier 1: Deterministic Analysis & AST Slicing
@@ -14,4 +14,4 @@ description: Implement or modify Tier 1 SARIF 2.1.0 ingestion, py-tree-sitter Py
 
 ## Verification
 - Slicing a typical Python file must complete in `< 1.0s`.
-- Write unit tests in `tests/test_tier1.py` covering malformed SARIF rejection, comment stripping, and token truncation.
+- Write unit tests in `backend/tests/test_tier1.py` covering malformed SARIF rejection, comment stripping, and token truncation.
